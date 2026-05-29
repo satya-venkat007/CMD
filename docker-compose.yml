@@ -1,6 +1,6 @@
 services:
   nextjs:
-    image: 200222959965.dkr.ecr.us-east-1.amazonaws.com/CKDwebsite:prod-v7
+    image: 200222959965.dkr.ecr.us-east-1.amazonaws.com/cmdwebsite:prod-v7
     build:
       context: .
       args:

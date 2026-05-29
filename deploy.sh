@@ -2,7 +2,7 @@
 set -e
 
 ECR_REGISTRY="200222959965.dkr.ecr.us-east-1.amazonaws.com"
-ECR_REPO="CKDwebsite"
+ECR_REPO="cmdwebsite"
 TAG="prod-v7"                         # ← production tag
 INSTANCE_ID="i-074e509f8c55e5567"    # ← update if different prod instance
 ECR_REGION="us-east-1"
@@ -25,7 +25,7 @@ COMMAND_ID=$(aws ssm send-command \
   --document-name "AWS-RunShellScript" \
   --parameters "commands=[
     \"aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 200222959965.dkr.ecr.us-east-1.amazonaws.com\",
-    \"docker pull 200222959965.dkr.ecr.us-east-1.amazonaws.com/CKDwebsite:$TAG\",
+    \"docker pull 200222959965.dkr.ecr.us-east-1.amazonaws.com/cmdwebsite:$TAG\",
     \"cd /home/ubuntu/app && docker compose down && docker compose up -d\",
     \"docker compose -f /home/ubuntu/app/docker-compose.yml exec nginx nginx -s reload || true\"
   ]" \
@@ -46,4 +46,4 @@ aws ssm get-command-invocation \
   --query "StandardOutputContent" \
   --output text
 
-echo "==> Done! Site is live at https://CKD.com"
+echo "==> Done! Site is live at https://cmd.com"

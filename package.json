@@ -1,5 +1,5 @@
 {
-  "name": "CKD -people first transformation company",
+  "name": "CMD -people first transformation company",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -43,7 +43,7 @@
     "axios": "^1.13.4",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "CKDk": "^1.1.1",
+    "cmdk": "^1.1.1",
     "date-fns": "^3.6.0",
     "emailjs-com": "^3.2.0",
     "embla-carousel-react": "^8.6.0",
@@ -75,6 +75,6 @@
     "eslint-config-next": "16.1.6",
     "postcss": "^8.5.6",
     "tailwindcss": "^3.4.19",
-    "typescript": "^5"
+    "typescript": "5.9.3"
   }
 }
