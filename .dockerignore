@@ -1,0 +1,71 @@
+# Dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Next.js
+.next
+out
+build
+
+# Environment variables (keep .env.example, exclude sensitive .env files)
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+coverage
+.nyc_output
+__tests__
+*.test.js
+*.test.jsx
+*.test.ts
+*.test.tsx
+*.spec.js
+*.spec.jsx
+*.spec.ts
+*.spec.tsx
+
+# Documentation
+README.md
+DOCKER_README.md
+PRODUCTION_GUIDE.md
+ENV_CHECKLIST.md
+FIX_GUIDE.md
+docs/
+*.mdx
+
+# Docker files
+.dockerignore
+Dockerfile
+Dockerfile.*
+docker-compose.yml
+docker-compose.*.yml
+
+# Misc
+*.log
+.eslintcache
+
+# Large media files (consider using CDN)
+# *.mp4
+# *.mov
+# *.avi
+# *.mkv
